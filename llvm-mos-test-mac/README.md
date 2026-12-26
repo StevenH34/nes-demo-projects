@@ -1,4 +1,4 @@
-I found the [`llvm-mos` compiler](https://github.com/llvm-mos/llvm-mos-sdk) and ran the [getting started](https://github.com/llvm-mos/llvm-mos-sdk#getting-started) section.
+I found the [llvm-mos compiler](https://github.com/llvm-mos/llvm-mos-sdk) and ran the [getting started](https://github.com/llvm-mos/llvm-mos-sdk#getting-started) section.
 
 After installing I ran this and got the obj dump:
 ```bash
